@@ -7,24 +7,24 @@
     "zh-CN": "Home Assistant (Vendor)，由 Armbian 社区维护并为 ROCK 5 ITX 打包，适用于 Roobi 自定义源安装。\nHome Assistant image tailored for smart-home automation projects.",
     "en": "Home Assistant (Vendor) is an Armbian image maintained for the ROCK 5 ITX platform and packaged for Roobi.\nHome Assistant image tailored for smart-home automation projects."
   },
-  "version": "Armbian_26.11.8_Rock-5-itx_trixie_vendor_6.1.172-homeassistant",
+  "version": "unavailable",
   "author": "Armbian",
-  "date": "2026-12-16",
+  "date": "2026-12-23",
   "download": [
     {
-      "file_name": "Armbian_26.11.8_Rock-5-itx_trixie_vendor_6.1.172-homeassistant.img.xz",
-      "size": 624872636,
+      "file_name": "Trixie_vendor_server-homeassistant.img.xz",
+      "size": 0,
       "urls": [
         "https://dl.armbian.com/rock-5-itx/Trixie_vendor_server-homeassistant"
       ],
-      "md5": "a1571e339764cfcde698feefbd73fc91"
+      "md5": ""
     }
   ],
   "scripts": [
     {
       "type": "auto",
       "text": "start",
-      "size": 2499490544
+      "size": 1500000000
     }
   ]
 }
