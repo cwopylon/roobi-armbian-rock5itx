@@ -7,24 +7,24 @@
     "zh-CN": "Resolute KDE Plasma (Current)，由 Armbian 社区维护并为 ROCK 5 ITX 打包，适用于 Roobi 自定义源安装。\nDesktop-oriented image with the KDE Plasma environment for everyday use.",
     "en": "Resolute KDE Plasma (Current) is an Armbian image maintained for the ROCK 5 ITX platform and packaged for Roobi.\nDesktop-oriented image with the KDE Plasma environment for everyday use."
   },
-  "version": "Armbian_26.11.3_Rock-5-itx_resolute_current_6.18.65_kde-plasma_desktop",
+  "version": "Armbian_26.11.11_Rock-5-itx_resolute_current_7.3.11_kde-plasma_desktop",
   "author": "Armbian",
-  "date": "2026-11-26",
+  "date": "2026-12-31",
   "download": [
     {
-      "file_name": "Armbian_26.11.3_Rock-5-itx_resolute_current_6.18.65_kde-plasma_desktop.img.xz",
-      "size": 1365195968,
+      "file_name": "Armbian_26.11.11_Rock-5-itx_resolute_current_7.3.11_kde-plasma_desktop.img.xz",
+      "size": 2712120384,
       "urls": [
         "https://dl.armbian.com/rock-5-itx/Resolute_current_kde-plasma"
       ],
-      "md5": "d4e3884f725ba7a857af7a01f6bb4cf2"
+      "md5": "7263efc33d0dc746141f119f5812baa8"
     }
   ],
   "scripts": [
     {
       "type": "auto",
       "text": "start",
-      "size": 4095587904
+      "size": 8136361152
     }
   ]
 }

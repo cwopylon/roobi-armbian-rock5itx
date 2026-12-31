@@ -7,24 +7,24 @@
     "zh-CN": "Trixie Minimal (Current)，由 Armbian 社区维护并为 ROCK 5 ITX 打包，适用于 Roobi 自定义源安装。\nLightweight, server-oriented image suited to headless deployments and custom setups.",
     "en": "Trixie Minimal (Current) is an Armbian image maintained for the ROCK 5 ITX platform and packaged for Roobi.\nLightweight, server-oriented image suited to headless deployments and custom setups."
   },
-  "version": "Armbian_26.11.3_Rock-5-itx_trixie_current_6.18.65_minimal",
+  "version": "Armbian_26.11.11_Rock-5-itx_trixie_current_7.3.11_minimal",
   "author": "Armbian",
-  "date": "2026-11-26",
+  "date": "2026-12-31",
   "download": [
     {
-      "file_name": "Armbian_26.11.3_Rock-5-itx_trixie_current_6.18.65_minimal.img.xz",
-      "size": 364094312,
+      "file_name": "Armbian_26.11.11_Rock-5-itx_trixie_current_7.3.11_minimal.img.xz",
+      "size": 410916560,
       "urls": [
         "https://dl.armbian.com/rock-5-itx/Trixie_current_minimal"
       ],
-      "md5": "2073ae63b5cd5862a6128054305b1094"
+      "md5": "c3615ae6df40df41c59f6916194e96a4"
     }
   ],
   "scripts": [
     {
       "type": "auto",
       "text": "start",
-      "size": 1456377248
+      "size": 1643666240
     }
   ]
 }
